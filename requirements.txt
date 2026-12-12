@@ -9,3 +9,4 @@ openpyxl
 jupyter
 nbconvert
 ipykernel
+pytest
